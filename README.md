@@ -4,4 +4,4 @@
 * Python 3
 * Pygame
 ### actually running:
-just run `main.py` and watch
+just run one of the `.py` files and watch
