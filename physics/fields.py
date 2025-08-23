@@ -59,7 +59,7 @@ def init(pygame):
                     UpQuark,
                     DownQuark,
                     #Positron,
-                )))
+                ))())
 
 def update():
     for field in fields:
