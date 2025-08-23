@@ -4,4 +4,4 @@
 * Python 3
 * Pygame
 ### actually running:
-just run one of the `.py` files and watch
+just run `main.py`, select the type of physics, and watch
